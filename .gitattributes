@@ -1,0 +1,3 @@
+# 部署时 dist 会被 git 推送(见 scripts/deploy.sh);机器上 core.autocrlf=true 会把 CRLF 转成 LF,
+# 而 vCard 规范(RFC 2426)要求 CRLF 换行,这里声明为二进制让 git 不做转换
+*.vcf binary
